@@ -1,0 +1,300 @@
+/* Exercise 1 : CSS Inclusion Methods */
+
+body {
+    background-color: #f4f7fa;
+}
+
+
+/* Exercise 2 : CSS Syntax and Comments */
+
+button {
+    cursor: pointer;
+    padding: 10px 15px;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #0d5cc0;
+}
+
+
+/* Exercise 3 : Selectors Playground */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h2 {
+    color: #1a4d80;
+    padding: 10px;
+}
+
+#mainHeader {
+    text-align: center;
+    background-color: #d8ecff;
+    padding: 20px;
+}
+
+#welcomeBanner {
+    background-color: #cfe8ff;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+#welcomeBanner h1 {
+    margin-bottom: 10px;
+}
+
+#welcomeBanner p {
+    margin-top: 8px;
+}
+
+.eventCard {
+    background-color: white;
+}
+
+.highlight {
+    color: #004080;
+    font-weight: bold;
+}
+
+h3,
+p {
+    line-height: 1.6;
+}
+
+
+/* Exercise 4 : Color and Background Styling */
+
+body {
+    background-image: url("https://images.unsplash.com/photo-1494526585095-c41746248156?w=1600");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-color: #f5f5f5;
+    color: #222222;
+}
+
+h2 {
+    background: linear-gradient(to right, #2f80ed, #56ccf2);
+    color: white;
+    border-radius: 5px;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+footer {
+    background-color: rgba(0, 0, 0, 0.85);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+
+/* Exercise 5 : Typography */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+h1 {
+    font-size: 36px;
+    font-weight: 600;
+}
+
+p {
+    font-size: 16px;
+    text-align: justify;
+    letter-spacing: 0.5px;
+    line-height: 1.8;
+}
+
+.highlight {
+    text-transform: uppercase;
+}
+
+
+/* Exercise 6 : Link and List Styling */
+
+nav {
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 10px;
+}
+
+a:link {
+    color: #004080;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: #ff6600;
+}
+
+a:active {
+    color: red;
+}
+
+ul {
+    list-style-type: square;
+    list-style-position: inside;
+}
+
+li {
+    margin: 5px;
+    padding: 5px;
+}
+
+
+/* Exercise 7 : Table Styling */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+table,
+th,
+td {
+    border: 1px solid #444;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: center;
+    vertical-align: top;
+}
+
+tr:nth-child(even) {
+    background-color: #eef6ff;
+}
+
+
+/* Exercise 8 : Box Model and Layout Control */
+
+.eventCard {
+    border: 2px solid #1a4d80;
+    margin: 20px;
+    padding: 20px;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: 3px solid orange;
+}
+input,
+select,
+textarea {
+    width: 350px;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+textarea {
+    width: 450px;
+}
+
+.hiddenExample {
+    visibility: hidden;
+}
+
+.noneExample {
+    display: none;
+}
+
+
+/* Exercise 9 : Multiple Columns in Text */
+
+.newsArticle {
+    column-count: 2;
+    column-gap: 30px;
+    column-rule: 1px solid gray;
+}
+
+
+/* Exercise 10 : Responsive Web Design */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: rgba(255, 255, 255, 0.92);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+    text-decoration: none;
+    margin: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    }
+
+    img {
+        width: 150px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+
+
+/* Exercise 11 : Debug and Test with DevTools */
+/*
+1. Use Chrome Device Toolbar for responsiveness testing
+2. Inspect styles using Inspect Element
+3. Verify styles.css is loaded using Network Tab
+4. Experiment with values using DevTools
+*/
+section {
+    margin-bottom: 25px;
+}
+
+td p {
+    margin-top: 8px;
+}
